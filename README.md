@@ -1,10 +1,7 @@
-- 👋 Hi, I’m @VINAYAKBHASKARI
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+👋 Hi, I’m Vinayak
 
-<!---
-VINAYAKBHASKARI/VINAYAKBHASKARI is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- 👀 I’m interested in Embedded Systems, IoT, Robotics, Electronics, and Software Development.
+- 🌱 I’m currently learning Python, C/C++, ESP32, Raspberry Pi, Web Development, and PCB Designing.
+- 💞️ I’m looking to collaborate on **IoT projects, Embedded Systems, Open-Source Projects, and Innovative Technologies.
+- 📫 How to reach me: Connect with me through GitHub!
+- ⚡ Fun fact: I love turning innovative ideas into real-world projects!
